@@ -1,243 +1,212 @@
 
-<!-- SAHANA HIREMAT | PREMIUM DEVELOPER PORTFOLIO -->
-
 <div align="center">
 
-<br/>
+  <h1>
+    <span style="color:#B99AFF;">SAHANA HIREMAT</span>
+  </h1>
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=13&duration=3500&pause=1200&color=9671C6&center=true&vCenter=true&width=650&lines=ARTIFICIAL+INTELLIGENCE+%26+MACHINE+LEARNING;EXPLORING+TECHNOLOGY+%7C+CREATING+POSSIBILITIES;WELCOME+TO+MY+DEVELOPER+SPACE" alt="Introduction"/>
-</p>
+  <h3>Artificial Intelligence & Machine Learning Developer</h3>
 
-# Sahana Hiremat
+  <p>
+    <i>Building intelligent solutions through curiosity, creativity and code.</i>
+  </p>
 
-### Technology · Intelligence · Innovation
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=B99AFF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Developing+Machine+Learning+Solutions;Turning+Ideas+Into+Applications;Learning+%7C+Building+%7C+Innovating" alt="Typing introduction" />
 
-<br/>
+  <br/>
 
-*Exploring the intersection of intelligent technology, creative thinking and real-world applications.*
+  <a href="https://github.com/sahanahiremat2005-maker">
+    <img src="https://img.shields.io/badge/GitHub-18131F?style=for-the-badge&logo=github&logoColor=D8C5FF" />
+  </a>
+  <a href="https://www.linkedin.com/in/sahanahiremat">
+    <img src="https://img.shields.io/badge/LinkedIn-18131F?style=for-the-badge&logo=linkedin&logoColor=D8C5FF" />
+  </a>
+  <a href="mailto:sahanahiremat2005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-18131F?style=for-the-badge&logo=gmail&logoColor=D8C5FF" />
+  </a>
 
-<br/>
+  <br/><br/>
 
-<a href="https://github.com/sahanahiremat2005-maker">
-  <img src="https://img.shields.io/badge/GitHub-Portfolio-7952A0?style=flat-square&logo=github&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/sahanahiremat">
-  <img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-A78BCA?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:sahanahiremat2005@gmail.com">
-  <img src="https://img.shields.io/badge/Contact-Email-C5A8E8?style=flat-square&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:EEE6FA,50:C7B2E6,100:8E6AB8&height=2&section=header&reversal=false"/>
+  <img src="https://komarev.com/ghpvc/?username=sahanahiremat2005-maker&label=PROFILE%20VIEWS&color=9B7BD3&style=flat-square" />
 
 </div>
 
 <br/>
 
 <div align="center">
-
-## THE PERSON BEHIND THE CODE
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=2&section=header" />
 </div>
 
-I'm interested in how technology evolves, how intelligent systems learn, and how creative ideas become meaningful applications.
+## ✦ A little about me
 
-My journey is driven by curiosity — exploring Artificial Intelligence, experimenting with emerging technologies, and developing practical solutions through programming.
+I'm an AI and Machine Learning enthusiast interested in the intersection of intelligent systems, technology and real-world problem solving.
 
-I enjoy approaching challenges with an open mind, learning beyond conventional boundaries, and discovering the possibilities that exist where creativity and technology meet.
+I enjoy exploring new technologies, experimenting with machine learning models, and transforming ideas into practical applications. My interests include computer vision, deep learning, data-driven systems and emerging AI technologies.
 
-I see every project as an opportunity to explore, every collaboration as a chance to gain perspective, and every new concept as a reason to keep building.
+I believe meaningful development comes from continuous learning, thoughtful experimentation and the courage to build something new.
 
 <br/>
 
 <div align="center">
 
-## TECHNOLOGY ECOSYSTEM
-
-*Tools, languages and technologies that shape my development journey.*
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,mysql,html,css,flask,tensorflow,sklearn,git,github,vscode,jupyter&theme=light" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-8B69B5?style=flat-square"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-A78BCA?style=flat-square"/>
-<img src="https://img.shields.io/badge/Deep%20Learning-C4ADE0?style=flat-square"/>
-<img src="https://img.shields.io/badge/Natural%20Language%20Processing-9676BC?style=flat-square"/>
-<img src="https://img.shields.io/badge/Generative%20AI-B99BDD?style=flat-square"/>
-<img src="https://img.shields.io/badge/IoT-C9B5E4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-B99AFF?style=flat-square" />
+  <img src="https://img.shields.io/badge/INTEREST-Computer%20Vision-C8A9FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/MINDSET-Continuous%20Learning-DCCBFF?style=flat-square" />
 
 </div>
 
 <br/>
+
+## ✦ Technology landscape
 
 <div align="center">
 
-## SELECTED WORK
+### Languages
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,html,css&theme=light" />
 
-*An intersection of experimentation, problem-solving and intelligent applications.*
+### AI · Machine Learning · Data
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,pytorch&theme=light" />
+
+### Development · Tools
+<img src="https://skillicons.dev/icons?i=flask,mysql,git,github,vscode,jupyter&theme=light" />
 
 </div>
+
+<br/>
+
+## ✦ Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>Crop Intelligence</h3>
+<h3>🌿 Crop Disease Classification</h3>
 
-**Computer Vision & Transfer Learning**
+**Computer Vision · Deep Learning**
 
-Exploring image-based crop disease classification through deep learning, using grape, potato and tomato leaf images.
+An image-based crop disease classification application using transfer learning and MobileNetV2.
 
-<br/>
-
-<sub>PYTHON · TENSORFLOW · MOBILENETV2 · CNN · FLASK</sub>
+- Leaf image classification
+- CNN-based feature learning
+- Flask prediction interface
+- Python and TensorFlow
 
 </td>
 <td width="50%" valign="top">
 
-<h3>Predictive Analytics</h3>
+<h3>📊 Insurance Cost Predictor</h3>
 
-**Insurance Cost Predictor**
+**Machine Learning · Predictive Analytics**
 
-An exploration of machine learning and data processing to develop a model that estimates insurance costs from input features.
+A machine learning project exploring insurance cost prediction using structured datasets.
 
-<br/>
-
-<sub>PYTHON · PANDAS · SCIKIT-LEARN</sub>
+- Data preprocessing
+- Exploratory data analysis
+- Regression modelling
+- Python, Pandas and Scikit-learn
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3>Assistive Technology</h3>
+<h3>🧠 EEG–EMG Assistive Control</h3>
 
-**EEG–EMG Assistive Control System**
+**Signal Processing · Intelligent Systems**
 
-Exploring biosignal-based assistive control concepts through signal processing, machine learning and IoT.
+An exploration of assistive control using EEG–EMG signals, machine learning and IoT concepts.
 
-<br/>
-
-<sub>PYTHON · SIGNAL PROCESSING · MACHINE LEARNING · IOT</sub>
+- Signal processing
+- Machine learning concepts
+- Assistive technology
+- Python and IoT
 
 </td>
 <td width="50%" valign="top">
 
-<h3>Emerging Technologies</h3>
+<h3>🌱 Edge AI Crop Intelligence</h3>
 
-**Intelligent Applications**
+**Edge AI · IoT · Smart Agriculture**
 
-Exploring artificial intelligence, natural language processing and new approaches to building useful technology-driven applications.
+Exploring crop disease severity detection and treatment recommendations through intelligent edge-based systems.
 
-<br/>
-
-<sub>AI · NLP · MACHINE LEARNING</sub>
+- Image-based disease analysis
+- IoT sensor integration
+- Edge AI concepts
+- Smart recommendations
 
 </td>
 </tr>
 </table>
 
-<br/>
-
 <div align="center">
-
-## BEYOND DEVELOPMENT
-
-*Technology is also about people, collaboration and new perspectives.*
-
+  <a href="https://github.com/sahanahiremat2005-maker?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-8F6BC5?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </div>
 
-My learning extends beyond coding through technical workshops, industry-oriented programmes and collaborative innovation events.
-
-**Professional learning**
-
-<details>
-<summary><b>Technical workshops and development programmes</b></summary>
-
 <br/>
 
-- EduBridge — Java Full Stack Development Workshop
-- Industry Readiness Program
-- Digital Academy — Learn Generative AI
-- Infosys Springboard — Technical learning
-- IBM SkillsBuild — Artificial Intelligence and Generative AI
-
-</details>
-
-**Innovation and collaboration**
-
-<details>
-<summary><b>Hackathons and project exhibitions</b></summary>
-
-<br/>
-
-- TechSprint Hackathon 2025–26
-- ASTRA-VA 24-Hour Innovation Hackathon
-- INNOVEX 2026 — Project Expo, VVIT
-- ReimaginWaste — 7th Edition, NIFT
-
-</details>
-
-My experience also includes exposure to machine learning through Future Interns and digital marketing through Veeday Consultants, giving me opportunities to explore different aspects of technology and professional work.
-
-<br/>
+## ✦ Beyond the code
 
 <div align="center">
 
-## GITHUB ACTIVITY
-
-*An evolving record of exploration, experimentation and development.*
-
-<br/>
-
-<img width="85%" src="https://github-readme-stats.vercel.app/api?username=sahanahiremat2005-maker&show_icons=true&hide_border=true&bg_color=00000000&title_color=8054A8&icon_color=A783CE&text_color=766783"/>
-
-<br/>
-
-<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahanahiremat2005-maker&layout=compact&hide_border=true&bg_color=00000000&title_color=8054A8&text_color=766783"/>
+| Area | Exploring |
+|:---|:---|
+| Artificial Intelligence | Intelligent applications and emerging AI |
+| Development | Java Full Stack and Python development |
+| Innovation | Hackathons, project expos and experimentation |
+| Professional Growth | Industry readiness and continuous learning |
 
 <br/>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=sahanahiremat2005-maker&theme=default&hide_border=true&background=FFFFFF00&ring=9671C6&fire=B99BDD&currStreakLabel=8054A8"/>
+<img src="https://img.shields.io/badge/WORKSHOPS-Java%20Full%20Stack%20%7C%20Generative%20AI-B99AFF?style=flat-square" />
+<img src="https://img.shields.io/badge/COMMUNITY-Hackathons%20%7C%20Innovation-C8A9FF?style=flat-square" />
 
 </div>
 
 <br/>
 
+## ✦ GitHub activity
+
 <div align="center">
 
-## CONNECTIONS
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sahanahiremat2005-maker&show_icons=true&hide_border=true&bg_color=0D0B12&title_color=C8A9FF&icon_color=B99AFF&text_color=E5DDF2&ring_color=B99AFF" />
 
-*Good ideas grow through meaningful connections.*
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahanahiremat2005-maker&layout=compact&hide_border=true&bg_color=0D0B12&title_color=C8A9FF&text_color=E5DDF2" />
 
-<br/>
+  <br/><br/>
 
-<a href="https://github.com/sahanahiremat2005-maker">
-  <img src="https://img.shields.io/badge/GitHub-7952A0?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/sahanahiremat">
-  <img src="https://img.shields.io/badge/LinkedIn-9676BC?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:sahanahiremat2005@gmail.com">
-  <img src="https://img.shields.io/badge/Email-C4A9E1?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+  <img width="75%" src="https://streak-stats.demolab.com?user=sahanahiremat2005-maker&hide_border=true&background=0D0B12&ring=B99AFF&fire=C8A9FF&currStreakLabel=C8A9FF&sideLabels=E5DDF2&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B91A8" />
 
-<br/><br/>
+  <br/><br/>
 
-<sub>SAHANA HIREMAT · PERSONAL DEVELOPER PORTFOLIO</sub>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sahanahiremat2005-maker&bg_color=0D0B12&color=C8A9FF&line=9B7BD3&point=E2D4FF&area=true&hide_border=true&custom_title=Contribution%20Journey" />
+
+</div>
 
 <br/>
 
-<sub>Curiosity creates direction. Innovation creates possibilities.</sub>
+## ✦ Let's connect
 
-<br/><br/>
+<div align="center">
+
+  <h3>Open to learning, collaboration and meaningful opportunities.</h3>
+
+  <a href="mailto:sahanahiremat2005@gmail.com">
+    <img src="https://img.shields.io/badge/LET'S%20TALK-B99AFF?style=for-the-badge&logo=gmail&logoColor=18131F" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/sahanahiremat">
+    <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-C8A9FF?style=for-the-badge&logo=linkedin&logoColor=18131F" />
+  </a>
+
+  <br/><br/>
+
+  <i>Curiosity creates ideas. Consistency turns them into reality.</i>
+
+  <br/><br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" />
 
 </div>
