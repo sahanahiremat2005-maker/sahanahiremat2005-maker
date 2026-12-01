@@ -1,88 +1,124 @@
 
 <div align="center">
 
-<img src="./assets/profile-background.svg" width="100%" alt="Lavender AI developer portfolio background"/>
+# Sahana Hiremat
+
+### Artificial Intelligence & Machine Learning Developer
+
+*Exploring intelligent systems. Building practical solutions. Growing through innovation.*
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=9673C8&center=true&vCenter=true&width=600&lines=Artificial+Intelligence;Machine+Learning;Deep+Learning;Computer+Vision;Building+with+Purpose" alt="Professional introduction"/>
 
 <br/>
 
 <a href="https://github.com/sahanahiremat2005-maker">
-  <img src="https://img.shields.io/badge/GitHub-211632?style=flat-square&logo=github&logoColor=D8C2FF"/>
+  <img src="https://img.shields.io/badge/GitHub-24212B?style=flat-square&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/sahanahiremat">
-  <img src="https://img.shields.io/badge/LinkedIn-211632?style=flat-square&logo=linkedin&logoColor=D8C2FF"/>
+  <img src="https://img.shields.io/badge/LinkedIn-9673C8?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:sahanahiremat2005@gmail.com">
-  <img src="https://img.shields.io/badge/Contact-211632?style=flat-square&logo=gmail&logoColor=D8C2FF"/>
+  <img src="https://img.shields.io/badge/Email-24212B?style=flat-square&logo=gmail&logoColor=white" />
 </a>
 
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=sahanahiremat2005-maker&label=PROFILE+VIEWS&color=9673C8&style=flat-square" />
+
 </div>
 
 ---
+
+## About
+
+I'm an Artificial Intelligence and Machine Learning enthusiast passionate about developing intelligent applications and exploring emerging technologies.
+
+My interests include machine learning, deep learning, computer vision, data-driven solutions and intelligent systems. I enjoy experimenting with ideas, learning new technologies and transforming concepts into practical applications.
+
+I see every project as an opportunity to learn, improve and create something meaningful.
+
+---
+
+## Technical Expertise
 
 <div align="center">
 
-### ABOUT
+**Programming Languages**
 
-*Curiosity-driven. Technology-focused. Always building.*
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java&theme=light" />
 
-I'm an Artificial Intelligence and Machine Learning enthusiast interested in intelligent applications, computer vision, deep learning and real-world problem solving.
+**AI, Machine Learning & Data**
 
-My work revolves around learning through experimentation, developing practical solutions and exploring how emerging technologies can create meaningful impact.
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=light" />
 
-</div>
+**Development & Tools**
 
----
-
-<div align="center">
-
-## TECHNOLOGY
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,html,css,tensorflow,pytorch,sklearn,opencv,flask,mysql,git,github,vscode,jupyter&perline=8"/>
+<img src="https://skillicons.dev/icons?i=html,css,flask,mysql,git,github,vscode,jupyter&theme=light" />
 
 </div>
 
 ---
 
-## SELECTED PROJECTS
+## Featured Projects
 
 <table>
 <tr>
-<td width="50%" bgcolor="#211632">
+<td width="50%" valign="top">
 
-### 🌿 Crop Intelligence
+### Crop Disease Classification
 
 **Computer Vision · Deep Learning**
 
-Crop disease classification using CNN and MobileNetV2, with a Flask-based prediction interface.
+An image-based crop disease classification application using CNN and MobileNetV2 transfer learning.
+
+- Leaf image classification
+- TensorFlow and Python
+- Flask prediction interface
 
 </td>
-<td width="50%" bgcolor="#211632">
+<td width="50%" valign="top">
 
-### 📊 Insurance Predictor
+### Insurance Cost Predictor
 
-**Machine Learning · Analytics**
+**Machine Learning · Data Analytics**
 
-Predictive modelling and data analysis using Python, Pandas and Scikit-learn.
+A predictive modelling project exploring insurance cost estimation using structured datasets.
+
+- Data preprocessing
+- Exploratory data analysis
+- Regression modelling
+- Pandas and Scikit-learn
 
 </td>
 </tr>
 <tr>
-<td width="50%" bgcolor="#211632">
+<td width="50%" valign="top">
 
-### 🧠 EEG–EMG Assistive Control
+### EEG–EMG Assistive Control System
 
 **Signal Processing · IoT**
 
-Exploration of machine learning and signal processing for assistive control applications.
+An exploration of assistive control applications using EEG–EMG signals, machine learning and IoT concepts.
+
+- Signal processing
+- Machine learning
+- Assistive technology
 
 </td>
-<td width="50%" bgcolor="#211632">
+<td width="50%" valign="top">
 
-### 🌱 Edge AI Agriculture
+### Edge AI Crop Intelligence
 
-**Edge AI · Smart Systems**
+**Edge AI · Smart Agriculture**
 
-Crop disease severity detection and treatment recommendation using IoT and AI concepts.
+An intelligent agriculture project focused on crop disease severity detection and treatment recommendations.
+
+- AI-based disease analysis
+- IoT sensor integration
+- Edge AI concepts
+- Smart recommendations
 
 </td>
 </tr>
@@ -90,46 +126,67 @@ Crop disease severity detection and treatment recommendation using IoT and AI co
 
 <div align="center">
 
-[EXPLORE ALL REPOSITORIES](https://github.com/sahanahiremat2005-maker?tab=repositories)
+<a href="https://github.com/sahanahiremat2005-maker?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore%20All%20Repositories-9673C8?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
+## Learning & Innovation
+
 <div align="center">
 
-## GITHUB INSIGHTS
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sahanahiremat2005-maker&show_icons=true&hide_border=true&bg_color=171020&title_color=C8A9FF&icon_color=B98AFF&text_color=E8DFF4"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahanahiremat2005-maker&layout=compact&hide_border=true&bg_color=171020&title_color=C8A9FF&text_color=E8DFF4"/>
-
-<br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=sahanahiremat2005-maker&hide_border=true&background=171020&ring=B98AFF&fire=C8A9FF&currStreakLabel=C8A9FF&sideLabels=E8DFF4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B9A9CC"/>
-
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sahanahiremat2005-maker&bg_color=171020&color=C8A9FF&line=9B7BD3&point=E8DFF4&area=true&hide_border=true"/>
+| Area | Interests |
+|:---|:---|
+| Artificial Intelligence | Intelligent applications and emerging AI |
+| Machine Learning | Model development and experimentation |
+| Development | Python, Java Full Stack and web technologies |
+| Innovation | Hackathons, project expos and collaborative learning |
+| Generative AI | Exploring modern AI tools and applications |
 
 </div>
 
 ---
 
+## GitHub Statistics
+
 <div align="center">
 
-## LET'S CONNECT
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sahanahiremat2005-maker&show_icons=true&hide_border=true&bg_color=FBF9FF&title_color=9673C8&icon_color=9673C8&text_color=40394A" />
 
-**Interested in ideas, collaboration and building something meaningful.**
-
-<a href="mailto:sahanahiremat2005@gmail.com">EMAIL</a>
-&nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/sahanahiremat">LINKEDIN</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/sahanahiremat2005-maker">GITHUB</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahanahiremat2005-maker&layout=compact&hide_border=true&bg_color=FBF9FF&title_color=9673C8&text_color=40394A" />
 
 <br/><br/>
 
-<sub>Designed with curiosity · Powered by continuous learning</sub>
+<img width="65%" src="https://streak-stats.demolab.com?user=sahanahiremat2005-maker&hide_border=true&background=FBF9FF&ring=9673C8&fire=B99AE8&currStreakLabel=9673C8&sideLabels=40394A&currStreakNum=40394A&sideNums=40394A&dates=8C8495" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sahanahiremat2005-maker&bg_color=FBF9FF&color=9673C8&line=B99AE8&point=7250A5&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+
+</div>
+
+---
+
+## Connect With Me
+
+<div align="center">
+
+I'm always interested in learning, collaborating and exploring meaningful technology opportunities.
+
+<br/>
+
+<a href="mailto:sahanahiremat2005@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-9673C8?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/sahanahiremat">
+  <img src="https://img.shields.io/badge/LINKEDIN-24212B?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/><br/>
+
+*Curiosity. Consistency. Continuous innovation.*
 
 </div>
