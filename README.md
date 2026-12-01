@@ -1,138 +1,160 @@
 
-<h1 align="center">✨ Hey, I'm Sahana Hiremat! ✨</h1>
+<div align="center">
 
-<h3 align="center">🌸 Dreamer | Creator | Learner | Future Innovator 🌸</h3>
+# SAHANA HIREMAT
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=2500&pause=800&color=BB86FC&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Exploring+the+world+of+technology.;Learning+something+new+every+day.;Dream+Big.+Think+Different.+Create+More." />
-</p>
+### Artificial Intelligence & Machine Learning | Aspiring AI/ML Engineer
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&height=120&section=header"/>
-</p>
+**Exploring technology. Building practical solutions. Growing through continuous learning.**
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sahanahiremat2005-maker)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahanahiremat)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sahanahiremat2005@gmail.com)
 
-## 🌷 About Me
-
-Hello! I'm Sahana, someone who loves exploring new ideas, learning new things and discovering possibilities beyond boundaries.
-
-- 🌱 Always curious and eager to learn.
-- 💡 Interested in creativity, innovation and technology.
-- 🚀 Love exploring new challenges and opportunities.
-- 🎯 Believe in continuous learning and self-growth.
-- ✨ Dream big, stay humble and keep moving forward.
-
-> "Don't just follow the path. Create one that inspires others."
+</div>
 
 ---
 
-## 💻 Technologies & Tools
+## ABOUT
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,mysql,html,css,flask,git,github,vscode,jupyter" />
-</p>
+I am an Artificial Intelligence and Machine Learning engineering student interested in developing technology-driven solutions and exploring emerging areas of computer science.
 
-## 🧠 Areas of Interest
+My interests include machine learning, artificial intelligence, data handling, image processing and intelligent applications. I enjoy working on practical projects, experimenting with new technologies and applying theoretical knowledge to real-world problems.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Machine_Learning-FF69B4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Deep_Learning-9370DB?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Data_Science-20B2AA?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/IoT-FF8C00?style=for-the-badge"/>
-</p>
+Through internships, technical workshops, hackathons and academic projects, I continue to develop my technical abilities, problem-solving skills and understanding of the technology industry.
+
+I believe in continuous learning, practical experience and building solutions that create meaningful impact.
 
 ---
 
-## 🚀 My Projects
+## EDUCATION
 
-### 🌿 Crop Disease Classification Using Transfer Learning
-- Image classification of grape, potato and tomato leaves.
-- Technologies: Python, TensorFlow, CNN, MobileNetV2 and Flask.
+**Bachelor of Engineering – Artificial Intelligence and Machine Learning**
 
-### 💰 Insurance Cost Predictor
-- Machine learning application to estimate insurance costs.
-- Technologies: Python, Pandas and Scikit-learn.
+Vijaya Vittala Institute of Technology, Bengaluru
 
-### 🧠 EEG–EMG Assistive Control System
-- Explored assistive control using biosignals and intelligent systems.
-- Technologies: Python, Machine Learning, Signal Processing and IoT.
-
-### 🤖 AI Recruitment Platform
-- Explored an AI-supported recruitment platform concept.
-- Technologies: Python, NLP, Machine Learning and Web Technologies.
+- Expected Graduation: 2027
+- CGPA: 8.9/10
 
 ---
 
-## 💼 Internship Experience
+## TECHNICAL SKILLS
 
-- **Future Interns** – Machine Learning Intern
-- **Veeday Consultants** – Digital Marketing Intern
+| Category | Technologies |
+|---|---|
+| Programming | Python, C, C++ |
+| AI & Machine Learning | Machine Learning, Deep Learning Fundamentals, Image Classification, NLP |
+| Data & Databases | SQL, MySQL, Pandas |
+| Web Development | HTML, CSS, Flask |
+| Developer Tools | Git, GitHub, VS Code, Jupyter Notebook |
+| Core Computer Science | OOP, DSA, DBMS, Computer Networks |
+| Additional Knowledge | IoT, Internet Security, Signal Processing |
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,mysql,html,css,flask,git,github,vscode" />
+
+</div>
 
 ---
 
-## 📜 Certifications & Learning
+## INTERNSHIP EXPERIENCE
 
-- Infosys Springboard – Python Fundamentals
-- Infosys Springboard – C Programming
-- Infosys Springboard – Mastering IoT with Arduino
-- IBM SkillsBuild – Introduction to Artificial Intelligence
-- IBM SkillsBuild – Large Language Model Basics
-- IBM SkillsBuild – Mastering the Art of Prompting
-- Cloud Computing and Computer Networks
+### Machine Learning Intern — Future Interns
+**March 2026 | Remote Internship**
+
+- Worked on four machine-learning projects as part of the internship programme.
+- Built and tested machine-learning models.
+- Applied Python and machine-learning concepts to practical project tasks.
+
+### Digital Marketing Intern — Veeday Consultants
+**21 August 2026 – 30 September 2026 | Bengaluru**
+
+- Supported digital marketing and online promotional activities.
+- Contributed to 11–20 campaign and promotional-post activities.
+- Assisted with campaign-related content and routine marketing tasks.
 
 ---
 
-## 🏆 Hackathons & Activities
+## FEATURED PROJECTS
+
+### 01. Crop Disease Classification Using Transfer Learning
+
+**Technologies:** Python, TensorFlow, CNN, MobileNetV2, Flask
+
+- Developed an image-classification project for grape, potato and tomato leaf images.
+- Applied transfer learning using MobileNetV2 and CNN concepts.
+- Created a Flask-based interface for image uploading and prediction.
+
+### 02. Insurance Cost Predictor
+
+**Technologies:** Python, Pandas, Scikit-learn
+
+- Developed a machine-learning application to estimate insurance costs.
+- Used Pandas for data processing and Scikit-learn for model development.
+
+### 03. EEG–EMG Assistive Control System
+
+**Technologies:** Python, Machine Learning, Signal Processing, IoT
+
+- Explored biosignal-based assistive control concepts.
+- Studied the application of signal processing, machine learning and IoT in assistive systems.
+
+---
+
+## PROFESSIONAL DEVELOPMENT & WORKSHOPS
+
+Actively participating in technical learning programmes and industry-oriented workshops to strengthen practical knowledge and understand evolving technology trends.
+
+**Technical Workshops & Programmes**
+
+- EduBridge – Java Full Stack Development Workshop
+- Industry Readiness Program
+- Digital Academy – Learn Generative AI
+
+**Additional Technical Learning**
+
+- Infosys Springboard – Programming, IoT, Computer Networks, Internet Security, Cloud Computing and Research Methodology.
+- IBM SkillsBuild – Artificial Intelligence, Large Language Models and Prompt Engineering.
+
+---
+
+## HACKATHONS & TECHNICAL ACTIVITIES
+
+Participated in technical events, innovation challenges and project exhibitions that encouraged collaboration, creativity and practical problem-solving.
 
 - TechSprint Hackathon 2025–26
-- ASTRA-VA 24-Hour Innovation Hackathon
-- INNOVEX 2026 Project Expo – VVIT
-- ReimaginWaste – 7th Edition, NIFT
+- ASTRA-VA – 24-Hour Innovation Hackathon
+- INNOVEX 2026 – Project Expo, Vijaya Vittala Institute of Technology
+- ReimaginWaste – 7th Edition, National Institute of Fashion Technology
 
 ---
 
-## 📊 GitHub Statistics
+## CURRENT INTERESTS
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahanahiremat2005-maker&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahanahiremat2005-maker&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sahanahiremat2005-maker&theme=tokyonight&hide_border=true" />
-</p>
+- Artificial Intelligence & Machine Learning
+- Deep Learning and NLP
+- Data Science and Data Engineering
+- Full Stack Development
+- Generative AI
+- Intelligent Applications and Emerging Technologies
 
 ---
 
-## 🤝 Let's Connect
+## CONNECT WITH ME
 
-<p align="center">
-  <a href="https://github.com/sahanahiremat2005-maker">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/sahanahiremat">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+I am always interested in connecting with fellow learners, developers and technology enthusiasts, sharing ideas and exploring opportunities to collaborate on meaningful projects.
 
----
+<div align="center">
 
-## 🐍 My Contribution Journey
+[![GitHub](https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/sahanahiremat2005-maker)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sahanahiremat2005-maker/sahanahiremat2005-maker/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
-</p>
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sahanahiremat)
 
----
+[![Email](https://img.shields.io/badge/Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahanahiremat2005@gmail.com)
 
-<h3 align="center">💜 Thanks for visiting my profile!</h3>
+**Thank you for visiting my profile!**
 
-<p align="center">
-  <i>Keep learning. Keep creating. Keep inspiring.</i>
-</p>
+*Learn continuously. Build thoughtfully. Innovate meaningfully.*
 
-<p align="center">
-  ✨ Made with curiosity and creativity by Sahana ✨
-</p>
+</div>
