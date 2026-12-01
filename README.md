@@ -5,13 +5,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=42&duration=3500&pause=100000&color=9673C8&center=true&vCenter=true&width=750&height=75&lines=Sahana+Hiremat" alt="Sahana Hiremat"/>
 
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="35" viewBox="0 0 280 35">
-  <path d="M5 25 C55 0 90 3 140 17 S220 32 275 7" stroke="#B99AE8" stroke-width="1.3" fill="none"/>
-  <circle cx="140" cy="17" r="3" fill="#9673C8"/>
-  <circle cx="5" cy="25" r="2" fill="#B99AE8"/>
-  <circle cx="275" cy="7" r="2" fill="#B99AE8"/>
-</svg>
-
 ### Artificial Intelligence & Machine Learning Developer
 
 *Intelligence · Creativity · Innovation*
@@ -36,51 +29,41 @@
 
 ---
 
-<div align="center">
-
-## ABOUT ME
-
-</div>
+## About Me
 
 I'm an Artificial Intelligence and Machine Learning enthusiast passionate about exploring intelligent systems and developing practical technology solutions.
 
-I enjoy experimenting with machine learning models, discovering emerging technologies and transforming ideas into applications. My interests span computer vision, deep learning, data-driven systems and intelligent automation.
+I enjoy experimenting with machine learning models, discovering emerging technologies and transforming ideas into applications.
 
-My approach to development is built around curiosity, continuous learning and creating solutions that have real-world value.
+My interests include:
 
-<br/>
+- Artificial Intelligence and Machine Learning
+- Deep Learning and Computer Vision
+- Data Science and Predictive Analytics
+- Intelligent Systems and IoT
+- Generative AI and emerging technologies
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-9673C8?style=flat-square"/>
-<img src="https://img.shields.io/badge/INTEREST-Computer%20Vision-B99AE8?style=flat-square"/>
-<img src="https://img.shields.io/badge/MINDSET-Continuous%20Learning-25212C?style=flat-square"/>
-
-</div>
+I believe in continuous learning, creative thinking and building technology that makes a meaningful difference.
 
 ---
 
+## Technical Skills
+
 <div align="center">
-
-## TECHNOLOGY & TOOLS
-
-*Technologies I explore, learn and build with.*
-
-<br/>
 
 **Programming Languages**
 
 <img src="https://skillicons.dev/icons?i=python,c,cpp,java&theme=light"/>
 
-<br/>
+<br/><br/>
 
-**Artificial Intelligence & Data Science**
+**AI, Machine Learning & Data Science**
 
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=light"/>
 
-<br/>
+<br/><br/>
 
-**Development & Platforms**
+**Development & Tools**
 
 <img src="https://skillicons.dev/icons?i=html,css,flask,mysql,git,github,vscode,jupyter&theme=light"/>
 
@@ -88,7 +71,7 @@ My approach to development is built around curiosity, continuous learning and cr
 
 ---
 
-## SELECTED PROJECTS
+## Featured Projects
 
 <table>
 <tr>
@@ -96,20 +79,20 @@ My approach to development is built around curiosity, continuous learning and cr
 
 ### 🌿 Crop Disease Classification
 
-<sub>COMPUTER VISION · DEEP LEARNING</sub>
+**Computer Vision · Deep Learning**
 
 An image-based crop disease classification application using CNN and MobileNetV2 transfer learning.
 
 - Leaf image classification
 - TensorFlow and Python
-- Flask-based prediction interface
+- Flask prediction interface
 
 </td>
 <td width="50%" valign="top">
 
 ### 📊 Insurance Cost Predictor
 
-<sub>MACHINE LEARNING · DATA ANALYTICS</sub>
+**Machine Learning · Data Analytics**
 
 A predictive modelling project focused on estimating insurance costs using structured datasets.
 
@@ -125,7 +108,7 @@ A predictive modelling project focused on estimating insurance costs using struc
 
 ### 🧠 EEG–EMG Assistive Control System
 
-<sub>SIGNAL PROCESSING · IOT</sub>
+**Signal Processing · IoT**
 
 An exploration of assistive control applications using EEG–EMG signals, machine learning and IoT concepts.
 
@@ -138,9 +121,9 @@ An exploration of assistive control applications using EEG–EMG signals, machin
 
 ### 🌱 Edge AI Crop Intelligence
 
-<sub>EDGE AI · SMART AGRICULTURE</sub>
+**Edge AI · Smart Agriculture**
 
-An intelligent agriculture project focused on crop disease severity detection and treatment recommendations.
+A project focused on crop disease severity detection and treatment recommendations using intelligent edge-based systems.
 
 - Disease severity analysis
 - IoT sensor integration
@@ -154,36 +137,28 @@ An intelligent agriculture project focused on crop disease severity detection an
 <div align="center">
 
 <a href="https://github.com/sahanahiremat2005-maker?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-9673C8?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-9673C8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-<div align="center">
+## Learning & Innovation
 
-## LEARNING & INNOVATION
-
-</div>
-
-I value learning beyond the classroom through technical workshops, innovation activities, project exhibitions and collaborative experiences.
-
-| Area | Exploration |
+| Area | Interests |
 |---|---|
-| Artificial Intelligence | Emerging AI applications |
+| Artificial Intelligence | Intelligent applications and emerging AI |
 | Machine Learning | Model development and experimentation |
-| Full Stack Development | Java and web technologies |
+| Development | Python, Java Full Stack and web technologies |
 | Generative AI | Modern AI tools and applications |
 | Innovation | Hackathons and project exhibitions |
 
 ---
 
+## GitHub Statistics
+
 <div align="center">
-
-## GITHUB INSIGHTS
-
-<br/>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=sahanahiremat2005-maker&show_icons=true&hide_border=true&bg_color=FBF9FF&title_color=9673C8&icon_color=9673C8&text_color=40394A"/>
 
@@ -201,32 +176,16 @@ I value learning beyond the classroom through technical workshops, innovation ac
 
 ---
 
-<div align="center">
-
-## BEYOND THE CODE
-
-*Curiosity drives exploration. Consistency creates progress.*
-
-<br/>
-
-<img src="https://img.shields.io/badge/LEARN-9673C8?style=flat-square"/>
-<img src="https://img.shields.io/badge/BUILD-25212C?style=flat-square"/>
-<img src="https://img.shields.io/badge/INNOVATE-B99AE8?style=flat-square"/>
-
-</div>
-
----
+## Let's Connect
 
 <div align="center">
 
-## LET'S CONNECT
-
-I'm open to meaningful collaborations, learning opportunities and exploring innovative ideas.
+I'm interested in meaningful collaborations, new learning opportunities and innovative technology projects.
 
 <br/>
 
 <a href="mailto:sahanahiremat2005@gmail.com">
-<img src="https://img.shields.io/badge/GET%20IN%20TOUCH-9673C8?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-9673C8?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/sahanahiremat">
@@ -235,6 +194,6 @@ I'm open to meaningful collaborations, learning opportunities and exploring inno
 
 <br/><br/>
 
-<sub>Designed with purpose · Built with curiosity · Driven by innovation</sub>
+*Curiosity. Consistency. Continuous Innovation.*
 
 </div>
